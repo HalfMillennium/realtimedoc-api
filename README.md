@@ -3,6 +3,10 @@ RealTimeDoc API
 
 RealTimeDoc API is the backend for the RealTimeDoc application. It is built using Python and leverages modern frameworks and tools to deliver robust functionality for document embedding, querying, and analysis. The API integrates advanced natural language processing and live datasets to provide insightful results.
 
+**[See the app at realtimedoc.io](https://www.realtimedoc.io)** · [Front-end code](https://github.com/HalfMillennium/realtimedoc-app)
+
+![The RealTimeDoc home page, which this API powers](docs/images/screenshot.png)
+
 * * *
 
 Features
